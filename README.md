@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 ## Python_CoP
 
 This repository is for code, documentation, presentations, etc. for the USEPA ORD Python user group. Be sure you don't post anything here that needs to be cleared before public release.
